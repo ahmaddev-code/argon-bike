@@ -1,0 +1,26 @@
+# Dependencies & Build
+node_modules/
+dist/
+.vite/
+
+# Local environment & secrets
+.env
+.env.*
+
+# Videos & social capture temp folders (never push to GitHub)
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.webm
+assets/
+social-videos/
+.social-capture-desk/
+.social-capture-mob/
+.social-chrome-profile/
+scripts/
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+*.log
